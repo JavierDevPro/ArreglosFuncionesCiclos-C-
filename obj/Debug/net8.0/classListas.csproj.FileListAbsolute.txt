@@ -1,0 +1,14 @@
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/bin/Debug/net8.0/classListas
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/bin/Debug/net8.0/classListas.deps.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/bin/Debug/net8.0/classListas.runtimeconfig.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/bin/Debug/net8.0/classListas.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/bin/Debug/net8.0/classListas.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/classListas.GeneratedMSBuildEditorConfig.editorconfig
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/classListas.AssemblyInfoInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/classListas.AssemblyInfo.cs
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/classListas.csproj.CoreCompileInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/classListas.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/refint/classListas.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/classListas.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/classListas.genruntimeconfig.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS1D3/classListas/obj/Debug/net8.0/ref/classListas.dll
